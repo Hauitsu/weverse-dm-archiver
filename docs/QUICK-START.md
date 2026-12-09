@@ -235,4 +235,4 @@ To bake a list into every future render, drop that file next to the room:
 
 `node src/cli.mjs render --room <slug>` then starts the page with those bookmarks already there, and
 you can still add or hide them one by one in the browser. The public export never carries a bookmark.
-See the README, section Bookmarks.
+See [Technical notes](TECHNICAL.md), section Bookmarks.
